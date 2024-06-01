@@ -50,7 +50,7 @@ Download the appropriate version of ChromeDriver for your Chrome browser from [h
 2. Run the main script:
 
     ```bash
-    python main.py
+    python scholarscraper.py
     ```
 
 3. Use the GUI to specify the search query, number of papers to download, and the save path.

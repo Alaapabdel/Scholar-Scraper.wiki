@@ -37,7 +37,7 @@ SCH✿LΛR SCRΛPƎR is a tool designed to help researchers and students downloa
 Install the required Python packages using the following command:
 
 ```bash
-pip install requests selenium beautifulsoup4 PyMuPDF tkinter
+pip install -r requirements.txt
 ```
 
 ### ChromeDriver

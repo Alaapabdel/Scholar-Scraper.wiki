@@ -39,3 +39,57 @@ Install the required Python packages using the following command:
 
 ```bash
 pip install requests selenium beautifulsoup4 PyMuPDF tkinter
+```
+
+### ChromeDriver
+
+Download the appropriate version of ChromeDriver for your Chrome browser from [here](https://sites.google.com/a/chromium.org/chromedriver/downloads) and place it in the `./driver/` directory.
+
+## Usage
+
+1. Clone this repository to your local machine.
+2. Run the main script:
+
+    ```bash
+    python main.py
+    ```
+
+3. Use the GUI to specify the search query, number of papers to download, and the save path.
+4. Click "Start Download" to begin the process.
+
+### GUI Elements
+
+- **Save Path**: Directory where downloaded papers will be saved.
+- **Search Query**: Query for searching papers on Google Scholar.
+- **Number of Papers**: Number of papers to download.
+- **Start Download**: Button to start the download process.
+- **CAPTCHA Resolved**: Button to click after resolving a CAPTCHA manually.
+
+## Configuration
+
+### Themes
+
+You can change the theme of the interface using the "Theme" menu:
+
+- **Floral Theme**: A dark theme with floral colors.
+- **Default Theme**: The default light theme.
+
+## Troubleshooting
+
+### Common Issues
+
+- **CAPTCHA Detected**: The tool may detect a CAPTCHA. Solve it manually in the browser and then click "CAPTCHA Resolved".
+- **Corrupted PDFs**: If a downloaded PDF is corrupted, it will be logged and removed. The tool will attempt to download the next paper.
+
+### Logs
+
+The log area displays messages about the download process, including errors and successful downloads.
+
+## Contributing
+
+We welcome contributions! Please read our [contributing guidelines](CONTRIBUTING.md) for details on how to contribute to the project.
+
+## Disclaimer
+
+This tool is intended for legal and ethical usage only. It is designed to assist in academic research for master's students and researchers. The developers are not responsible for any misuse of the tool.
+

@@ -10,8 +10,7 @@ Welcome to the SCH✿LΛR SCRΛPƎR GitHub Wiki! This tool automates the process
 4. [Usage](#usage)
 5. [Configuration](#configuration)
 6. [Troubleshooting](#troubleshooting)
-7. [Contributing](#contributing)
-8. [Disclaimer](#disclaimer)
+7. [Disclaimer](#disclaimer)
 
 ## Overview
 
@@ -84,10 +83,6 @@ You can change the theme of the interface using the "Theme" menu:
 ### Logs
 
 The log area displays messages about the download process, including errors and successful downloads.
-
-## Contributing
-
-We welcome contributions! Please read our [contributing guidelines](CONTRIBUTING.md) for details on how to contribute to the project.
 
 ## Disclaimer
 
